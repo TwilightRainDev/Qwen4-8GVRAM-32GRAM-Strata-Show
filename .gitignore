@@ -1,0 +1,43 @@
+# 生成的配置与运行态
+strata-serve.json
+strata-serve.json.tmp
+logs/
+chats/
+prompts/
+ask/
+bench/tmp/
+conversation-spill/
+__pycache__/
+*.pyc
+*.pyo
+
+# 上游组件、虚拟环境与模型（体积大，不随仓库上传）
+bench/strata-terminal/
+bench/venv-win/
+bench/llama-b13083/
+bench/strata-data/
+engine/
+pack/
+mtp-rt/
+*.gguf
+*.pack
+*.bin
+*.dll
+*.exe
+
+# 旧测试文本与派生 token（不收录作品正文）
+bench/prompt-100k.txt
+bench/prompt-100k.tokens
+bench/tok4k.txt
+
+# 本地结果与备份
+bench/tools/perf-ab/base.json
+bench/tools/perf-ab/result-*.json
+bench/tools/perf-ab/sitecustomize.py.bak
+bench/tools/kv-ab/config-*.json
+bench/tools/thread-ab/*.bak
+bench/tools/thread-ab/retest/
+
+# 本机敏感目录
+Config/Key/
+Config/Sessions/

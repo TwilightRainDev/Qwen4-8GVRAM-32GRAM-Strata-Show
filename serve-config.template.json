@@ -1,0 +1,144 @@
+{
+ "exe": "${STRATA_HOME}/engine/0.1.79-cuda13/strata.exe",
+ "cwd": "${STRATA_HOME}/engine/0.1.79-cuda13",
+ "tokenizer": "${ROOT}/pack/tokenizer",
+ "model_name": "qwen4-35b-a3b-ud-iq4_xs",
+ "arch": "qwen4exp_q4_lite",
+ "aliases": ["Qwen4-35B-A3B"],
+ "host": "127.0.0.1",
+ "log": "${ROOT}/logs/engine.log",
+ "engine_ready_s": 600,
+ "env": {
+  "STRATA_RAM_KEEP_GIB": "0"
+ },
+ "mcp_servers": {
+  "web": {
+   "command": "${ROOT}/bench/venv-win/Scripts/python.exe",
+   "args": [
+    "${ROOT}/tools/websearch-mcp.py"
+   ],
+   "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8"
+   }
+  },
+  "local": {
+   "command": "C:/Windows/System32/wsl.exe",
+   "args": [
+    "-d",
+    "${WSL_DISTRO}",
+    "-e",
+    "python3",
+    "${WSL_ROOT}/tools/local-exec-mcp.py"
+   ],
+   "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUNBUFFERED": "1",
+    "STRATA_EXEC_ROOTS": "${WSL_EXEC_ROOTS}",
+    "WSLENV": "STRATA_EXEC_ROOTS:PYTHONUTF8:PYTHONIOENCODING:PYTHONUNBUFFERED"
+   }
+  },
+  "ask": {
+   "command": "${ROOT}/bench/venv-win/Scripts/python.exe",
+   "args": [
+    "${ROOT}/tools/ask-mcp.py"
+   ],
+   "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUNBUFFERED": "1"
+   }
+  },
+  "computer": {
+   "command": "${ROOT}/bench/venv-win/Scripts/python.exe",
+   "args": [
+    "${ROOT}/tools/computer-mcp.py"
+   ],
+   "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUNBUFFERED": "1"
+   }
+  },
+  "browser": {
+   "command": "${ROOT}/bench/venv-win/Scripts/python.exe",
+   "args": [
+    "${ROOT}/tools/browser-mcp.py"
+   ],
+   "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUNBUFFERED": "1"
+   }
+  }
+ },
+ "mcp": {
+  "timeout_s": 600,
+  "max_result_chars": 8000,
+  "max_rounds": 20,
+  "image_results": true
+ },
+ "args": [
+  "--pack",
+  "${ROOT}/pack",
+  "--native",
+  "${ROOT}/trunk40.gguf",
+  "--native-dense-gguf",
+  "${ROOT}/trunk40.gguf",
+  "--ple-gguf",
+  "${ROOT}/Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00002-of-00002.gguf",
+  "--expert-profile",
+  "${ROOT}/bench/tmp/expert-profile-40x256.bin",
+  "--expert-cache",
+  "auto",
+  "--prefill",
+  "auto",
+  "--max-context",
+  "131072",
+  "--kv",
+  "int8",
+  "--vram-reserve-mib",
+  "256",
+  "--mtp",
+  "${ROOT}/mtp-rt",
+  "--spec",
+  "4",
+  "--spec-min-p",
+  "0.5",
+  "--vision",
+  "--prompt-cache",
+  "4",
+  "--conversation-cache-mib",
+  "1536",
+  "--conversation-spill-dir",
+  "${ROOT}/bench/tmp/conversation-spill",
+  "--conversation-spill-mib",
+  "3072",
+  "--pool-workers",
+  "6",
+  "--kv-resident",
+  "20480"
+ ],
+ "vision": {
+  "exe": "${STRATA_HOME}/engine/0.1.79-cuda13/strata-vision.exe",
+  "mmproj": "${ROOT}/mmproj-BF16.gguf",
+  "model": "${ROOT}/trunk40.gguf",
+  "gpu": false,
+  "max_tokens": 1024,
+  "elastic": true,
+  "elastic_idle_s": 120
+ },
+ "user_args": [
+  "--vram-reserve-mib",
+  "256"
+ ],
+ "expert_profile_save": "${ROOT}/bench/tmp/expert-profile-learned.bin",
+ "expert_profile_save_every": 10,
+ "drafting": "dflash2",
+ "dflash2": {
+  "tap": "block-input"
+ },
+ "adaptive_idle": true,
+ "idle_unload_s": 300
+}
