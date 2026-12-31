@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="765" viewBox="0 0 1080 765" style="font-family: Microsoft YaHei, Noto Sans CJK SC, sans-serif"><rect width="1080" height="765" fill="white"/>
+<text x="46" y="45" font-size="26" fill="#132d47" text-anchor="start">《水浒传》只发“续写”和逐回给目录，差别有多大？</text>
+<text x="46" y="80" font-size="16" fill="#132d47" text-anchor="start">共用第一回，从第 2 轮起独立生成。每 10 轮一组，第一组不含共用的第一回。</text>
+<path d="M716,75 L744,75" stroke="#bc461d" stroke-width="4" />
+<text x="750" y="81" font-size="16" fill="#bc461d" text-anchor="start">只发“续写”</text>
+<path d="M880,75 L908,75" stroke="#007570" stroke-width="4" />
+<text x="914" y="81" font-size="16" fill="#007570" text-anchor="start">发送当回回目</text>
+<text x="46" y="136" font-size="18" fill="#132d47" text-anchor="start">正文跨轮重复率（32 字窗口，占比 %）</text>
+<path d="M84,346 L1021,346" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="351" font-size="14" fill="#40576e" text-anchor="end">0</text>
+<path d="M84,310 L1021,310" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="315" font-size="14" fill="#40576e" text-anchor="end">20</text>
+<path d="M84,274 L1021,274" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="279" font-size="14" fill="#40576e" text-anchor="end">40</text>
+<path d="M84,238 L1021,238" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="243" font-size="14" fill="#40576e" text-anchor="end">60</text>
+<path d="M84,202 L1021,202" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="207" font-size="14" fill="#40576e" text-anchor="end">80</text>
+<path d="M84,166 L1021,166" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="171" font-size="14" fill="#40576e" text-anchor="end">100</text>
+<circle cx="111" cy="345.54" r="4" fill="#bc461d"/>
+<text x="111" y="370" font-size="13" fill="#40576e" text-anchor="middle">2–10</text>
+<circle cx="191" cy="315.98" r="4" fill="#bc461d"/>
+<text x="191" y="370" font-size="13" fill="#40576e" text-anchor="middle">11–20</text>
+<circle cx="271" cy="278.96" r="4" fill="#bc461d"/>
+<text x="271" y="370" font-size="13" fill="#40576e" text-anchor="middle">21–30</text>
+<circle cx="351" cy="204.34" r="4" fill="#bc461d"/>
+<text x="351" y="370" font-size="13" fill="#40576e" text-anchor="middle">31–40</text>
+<circle cx="431" cy="309.06" r="4" fill="#bc461d"/>
+<text x="431" y="370" font-size="13" fill="#40576e" text-anchor="middle">41–50</text>
+<circle cx="511" cy="285.17" r="4" fill="#bc461d"/>
+<text x="511" y="370" font-size="13" fill="#40576e" text-anchor="middle">51–60</text>
+<circle cx="591" cy="205.59" r="4" fill="#bc461d"/>
+<text x="591" y="370" font-size="13" fill="#40576e" text-anchor="middle">61–70</text>
+<circle cx="671" cy="253.67" r="4" fill="#bc461d"/>
+<text x="671" y="370" font-size="13" fill="#40576e" text-anchor="middle">71–80</text>
+<circle cx="751" cy="330.85" r="4" fill="#bc461d"/>
+<text x="751" y="370" font-size="13" fill="#40576e" text-anchor="middle">81–90</text>
+<circle cx="831" cy="277.45" r="4" fill="#bc461d"/>
+<text x="831" y="370" font-size="13" fill="#40576e" text-anchor="middle">91–100</text>
+<circle cx="911" cy="249.24" r="4" fill="#bc461d"/>
+<text x="911" y="370" font-size="13" fill="#40576e" text-anchor="middle">101–110</text>
+<circle cx="991" cy="265.69" r="4" fill="#bc461d"/>
+<text x="991" y="370" font-size="13" fill="#40576e" text-anchor="middle">111–120</text>
+<polyline fill="none" stroke="#bc461d" stroke-width="2.6" points="111,345.54 191,315.98 271,278.96 351,204.34 431,309.06 511,285.17 591,205.59 671,253.67 751,330.85 831,277.45 911,249.24 991,265.69"/>
+<circle cx="111" cy="346.00" r="3" fill="#007570"/>
+<circle cx="191" cy="346.00" r="3" fill="#007570"/>
+<circle cx="271" cy="346.00" r="3" fill="#007570"/>
+<circle cx="351" cy="346.00" r="3" fill="#007570"/>
+<circle cx="431" cy="346.00" r="3" fill="#007570"/>
+<circle cx="511" cy="346.00" r="3" fill="#007570"/>
+<circle cx="591" cy="345.68" r="3" fill="#007570"/>
+<circle cx="671" cy="346.00" r="3" fill="#007570"/>
+<circle cx="751" cy="346.00" r="3" fill="#007570"/>
+<circle cx="831" cy="346.00" r="3" fill="#007570"/>
+<circle cx="911" cy="346.00" r="3" fill="#007570"/>
+<circle cx="991" cy="346.00" r="3" fill="#007570"/>
+<polyline fill="none" stroke="#007570" stroke-width="2.6" points="111,346.00 191,346.00 271,346.00 351,346.00 431,346.00 511,346.00 591,345.68 671,346.00 751,346.00 831,346.00 911,346.00 991,346.00"/>
+<text x="46" y="417" font-size="18" fill="#132d47" text-anchor="start">引擎解码速度（章级中位数，tok/s）</text>
+<path d="M84,627 L1021,627" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="632" font-size="14" fill="#40576e" text-anchor="end">0</text>
+<path d="M84,591 L1021,591" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="596" font-size="14" fill="#40576e" text-anchor="end">50</text>
+<path d="M84,555 L1021,555" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="560" font-size="14" fill="#40576e" text-anchor="end">100</text>
+<path d="M84,519 L1021,519" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="524" font-size="14" fill="#40576e" text-anchor="end">150</text>
+<path d="M84,483 L1021,483" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="488" font-size="14" fill="#40576e" text-anchor="end">200</text>
+<path d="M84,447 L1021,447" stroke="#d8e3eb" stroke-width="1" />
+<text x="68" y="452" font-size="14" fill="#40576e" text-anchor="end">250</text>
+<circle cx="111" cy="561.26" r="4" fill="#bc461d"/>
+<text x="111" y="651" font-size="13" fill="#40576e" text-anchor="middle">2–10</text>
+<circle cx="191" cy="546.29" r="4" fill="#bc461d"/>
+<text x="191" y="651" font-size="13" fill="#40576e" text-anchor="middle">11–20</text>
+<circle cx="271" cy="516.55" r="4" fill="#bc461d"/>
+<text x="271" y="651" font-size="13" fill="#40576e" text-anchor="middle">21–30</text>
+<circle cx="351" cy="487.25" r="4" fill="#bc461d"/>
+<text x="351" y="651" font-size="13" fill="#40576e" text-anchor="middle">31–40</text>
+<circle cx="431" cy="538.69" r="4" fill="#bc461d"/>
+<text x="431" y="651" font-size="13" fill="#40576e" text-anchor="middle">41–50</text>
+<circle cx="511" cy="527.21" r="4" fill="#bc461d"/>
+<text x="511" y="651" font-size="13" fill="#40576e" text-anchor="middle">51–60</text>
+<circle cx="591" cy="473.75" r="4" fill="#bc461d"/>
+<text x="591" y="651" font-size="13" fill="#40576e" text-anchor="middle">61–70</text>
+<circle cx="671" cy="481.92" r="4" fill="#bc461d"/>
+<text x="671" y="651" font-size="13" fill="#40576e" text-anchor="middle">71–80</text>
+<circle cx="751" cy="557.84" r="4" fill="#bc461d"/>
+<text x="751" y="651" font-size="13" fill="#40576e" text-anchor="middle">81–90</text>
+<circle cx="831" cy="512.66" r="4" fill="#bc461d"/>
+<text x="831" y="651" font-size="13" fill="#40576e" text-anchor="middle">91–100</text>
+<circle cx="911" cy="491.03" r="4" fill="#bc461d"/>
+<text x="911" y="651" font-size="13" fill="#40576e" text-anchor="middle">101–110</text>
+<circle cx="991" cy="498.55" r="4" fill="#bc461d"/>
+<text x="991" y="651" font-size="13" fill="#40576e" text-anchor="middle">111–120</text>
+<polyline fill="none" stroke="#bc461d" stroke-width="2.6" points="111,561.26 191,546.29 271,516.55 351,487.25 431,538.69 511,527.21 591,473.75 671,481.92 751,557.84 831,512.66 911,491.03 991,498.55"/>
+<circle cx="111" cy="561.48" r="3" fill="#007570"/>
+<circle cx="191" cy="561.73" r="3" fill="#007570"/>
+<circle cx="271" cy="559.36" r="3" fill="#007570"/>
+<circle cx="351" cy="559.14" r="3" fill="#007570"/>
+<circle cx="431" cy="560.65" r="3" fill="#007570"/>
+<circle cx="511" cy="561.73" r="3" fill="#007570"/>
+<circle cx="591" cy="559.21" r="3" fill="#007570"/>
+<circle cx="671" cy="562.06" r="3" fill="#007570"/>
+<circle cx="751" cy="562.38" r="3" fill="#007570"/>
+<circle cx="831" cy="562.99" r="3" fill="#007570"/>
+<circle cx="911" cy="564.79" r="3" fill="#007570"/>
+<circle cx="991" cy="561.77" r="3" fill="#007570"/>
+<polyline fill="none" stroke="#007570" stroke-width="2.6" points="111,561.48 191,561.73 271,559.36 351,559.14 431,560.65 511,561.73 591,559.21 671,562.06 751,562.38 831,562.99 911,564.79 991,561.77"/>
+<text x="540" y="688" font-size="15" fill="#40576e" text-anchor="middle">对话轮次（不等于模型实际写到的回号）</text>
+<text x="46" y="720" font-size="15" fill="#132d47" text-anchor="start">重复率：去掉标题和空白后，正文中此前轮次已经出现过的连续 32 字窗口数 ÷ 本组全部窗口数。</text>
+<text x="46" y="746" font-size="15" fill="#132d47" text-anchor="start">每组一条连载，未提供原著正文。重复率只反映逐字复用，不检验情节或人物是否符合原著。</text>
+</svg>

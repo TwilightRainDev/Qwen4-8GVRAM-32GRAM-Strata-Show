@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="805" viewBox="0 0 1100 805" style="font-family:Microsoft YaHei, Noto Sans CJK SC, sans-serif"><rect width="1100" height="805" fill="white"/>
+<text x="46" y="51" font-size="26" fill="#192f46" text-anchor="start">《仙人修凡传》原创连载：章号和情节线索各有多大作用？</text>
+<text x="46" y="90" font-size="17" fill="#192f46" text-anchor="start">共用第一章，从第 2 轮起独立续写，每 10 轮一组。</text>
+<path d="M585,85 L615,85" stroke="#bc461d" stroke-width="4"/>
+<text x="622" y="91" font-size="16" fill="#bc461d" text-anchor="start">只发“续写”</text>
+<path d="M739,85 L769,85" stroke="#384cc1" stroke-width="4"/>
+<text x="776" y="91" font-size="16" fill="#384cc1" text-anchor="start">只给章号</text>
+<path d="M893,85 L923,85" stroke="#007570" stroke-width="4"/>
+<text x="930" y="91" font-size="16" fill="#007570" text-anchor="start">章号＋当章标题</text>
+<text x="46" y="144" font-size="19" fill="#192f46" text-anchor="start">跨章重复率（正文连续 32 字窗口，%）</text>
+<path d="M85,355 L1040,355" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="360" font-size="14" fill="#40576e" text-anchor="end">0</text>
+<path d="M85,319 L1040,319" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="324" font-size="14" fill="#40576e" text-anchor="end">20</text>
+<path d="M85,283 L1040,283" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="288" font-size="14" fill="#40576e" text-anchor="end">40</text>
+<path d="M85,247 L1040,247" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="252" font-size="14" fill="#40576e" text-anchor="end">60</text>
+<path d="M85,211 L1040,211" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="216" font-size="14" fill="#40576e" text-anchor="end">80</text>
+<path d="M85,175 L1040,175" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="180" font-size="14" fill="#40576e" text-anchor="end">100</text>
+<circle cx="111" cy="355.000" r="5.0" fill="#bc461d"/>
+<text x="111" y="380" font-size="13" fill="#40576e" text-anchor="middle">2–10</text>
+<circle cx="193" cy="336.089" r="5.0" fill="#bc461d"/>
+<text x="193" y="380" font-size="13" fill="#40576e" text-anchor="middle">11–20</text>
+<circle cx="275" cy="355.000" r="5.0" fill="#bc461d"/>
+<text x="275" y="380" font-size="13" fill="#40576e" text-anchor="middle">21–30</text>
+<circle cx="357" cy="355.000" r="5.0" fill="#bc461d"/>
+<text x="357" y="380" font-size="13" fill="#40576e" text-anchor="middle">31–40</text>
+<circle cx="439" cy="354.750" r="5.0" fill="#bc461d"/>
+<text x="439" y="380" font-size="13" fill="#40576e" text-anchor="middle">41–50</text>
+<circle cx="521" cy="343.179" r="5.0" fill="#bc461d"/>
+<text x="521" y="380" font-size="13" fill="#40576e" text-anchor="middle">51–60</text>
+<circle cx="603" cy="325.277" r="5.0" fill="#bc461d"/>
+<text x="603" y="380" font-size="13" fill="#40576e" text-anchor="middle">61–70</text>
+<circle cx="685" cy="277.116" r="5.0" fill="#bc461d"/>
+<text x="685" y="380" font-size="13" fill="#40576e" text-anchor="middle">71–80</text>
+<circle cx="767" cy="235.592" r="5.0" fill="#bc461d"/>
+<text x="767" y="380" font-size="13" fill="#40576e" text-anchor="middle">81–90</text>
+<circle cx="849" cy="231.612" r="5.0" fill="#bc461d"/>
+<text x="849" y="380" font-size="13" fill="#40576e" text-anchor="middle">91–100</text>
+<circle cx="931" cy="187.515" r="5.0" fill="#bc461d"/>
+<text x="931" y="380" font-size="13" fill="#40576e" text-anchor="middle">101–110</text>
+<circle cx="1013" cy="229.735" r="5.0" fill="#bc461d"/>
+<text x="1013" y="380" font-size="13" fill="#40576e" text-anchor="middle">111–120</text>
+<polyline fill="none" stroke="#bc461d" stroke-width="2.7" points="111,355.000 193,336.089 275,355.000 357,355.000 439,354.750 521,343.179 603,325.277 685,277.116 767,235.592 849,231.612 931,187.515 1013,229.735"/>
+<circle cx="111" cy="355.000" r="3.6" fill="#384cc1"/>
+<circle cx="193" cy="355.000" r="3.6" fill="#384cc1"/>
+<circle cx="275" cy="355.000" r="3.6" fill="#384cc1"/>
+<circle cx="357" cy="334.364" r="3.6" fill="#384cc1"/>
+<circle cx="439" cy="329.714" r="3.6" fill="#384cc1"/>
+<circle cx="521" cy="298.577" r="3.6" fill="#384cc1"/>
+<circle cx="603" cy="243.720" r="3.6" fill="#384cc1"/>
+<circle cx="685" cy="206.231" r="3.6" fill="#384cc1"/>
+<circle cx="767" cy="183.115" r="3.6" fill="#384cc1"/>
+<circle cx="849" cy="203.031" r="3.6" fill="#384cc1"/>
+<circle cx="931" cy="209.906" r="3.6" fill="#384cc1"/>
+<circle cx="1013" cy="191.534" r="3.6" fill="#384cc1"/>
+<polyline fill="none" stroke="#384cc1" stroke-width="2.7" points="111,355.000 193,355.000 275,355.000 357,334.364 439,329.714 521,298.577 603,243.720 685,206.231 767,183.115 849,203.031 931,209.906 1013,191.534"/>
+<circle cx="111" cy="355.000" r="2.2" fill="#007570"/>
+<circle cx="193" cy="355.000" r="2.2" fill="#007570"/>
+<circle cx="275" cy="355.000" r="2.2" fill="#007570"/>
+<circle cx="357" cy="354.895" r="2.2" fill="#007570"/>
+<circle cx="439" cy="354.862" r="2.2" fill="#007570"/>
+<circle cx="521" cy="354.645" r="2.2" fill="#007570"/>
+<circle cx="603" cy="354.926" r="2.2" fill="#007570"/>
+<circle cx="685" cy="354.585" r="2.2" fill="#007570"/>
+<circle cx="767" cy="348.359" r="2.2" fill="#007570"/>
+<circle cx="849" cy="344.306" r="2.2" fill="#007570"/>
+<circle cx="931" cy="343.230" r="2.2" fill="#007570"/>
+<circle cx="1013" cy="343.190" r="2.2" fill="#007570"/>
+<polyline fill="none" stroke="#007570" stroke-width="2.7" points="111,355.000 193,355.000 275,355.000 357,354.895 439,354.862 521,354.645 603,354.926 685,354.585 767,348.359 849,344.306 931,343.230 1013,343.190"/>
+<text x="46" y="444" font-size="19" fill="#192f46" text-anchor="start">引擎解码速度（各轮中位数，tok/s）</text>
+<path d="M85,655 L1040,655" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="660" font-size="14" fill="#40576e" text-anchor="end">0</text>
+<path d="M85,619 L1040,619" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="624" font-size="14" fill="#40576e" text-anchor="end">35</text>
+<path d="M85,583 L1040,583" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="588" font-size="14" fill="#40576e" text-anchor="end">70</text>
+<path d="M85,547 L1040,547" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="552" font-size="14" fill="#40576e" text-anchor="end">105</text>
+<path d="M85,511 L1040,511" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="516" font-size="14" fill="#40576e" text-anchor="end">140</text>
+<path d="M85,475 L1040,475" stroke="#dce5ec" stroke-width="1"/>
+<text x="70" y="480" font-size="14" fill="#40576e" text-anchor="end">175</text>
+<circle cx="111" cy="562.943" r="5.0" fill="#bc461d"/>
+<text x="111" y="680" font-size="13" fill="#40576e" text-anchor="middle">2–10</text>
+<circle cx="193" cy="560.629" r="5.0" fill="#bc461d"/>
+<text x="193" y="680" font-size="13" fill="#40576e" text-anchor="middle">11–20</text>
+<circle cx="275" cy="563.611" r="5.0" fill="#bc461d"/>
+<text x="275" y="680" font-size="13" fill="#40576e" text-anchor="middle">21–30</text>
+<circle cx="357" cy="563.920" r="5.0" fill="#bc461d"/>
+<text x="357" y="680" font-size="13" fill="#40576e" text-anchor="middle">31–40</text>
+<circle cx="439" cy="565.669" r="5.0" fill="#bc461d"/>
+<text x="439" y="680" font-size="13" fill="#40576e" text-anchor="middle">41–50</text>
+<circle cx="521" cy="563.251" r="5.0" fill="#bc461d"/>
+<text x="521" y="680" font-size="13" fill="#40576e" text-anchor="middle">51–60</text>
+<circle cx="603" cy="552.811" r="5.0" fill="#bc461d"/>
+<text x="603" y="680" font-size="13" fill="#40576e" text-anchor="middle">61–70</text>
+<circle cx="685" cy="535.840" r="5.0" fill="#bc461d"/>
+<text x="685" y="680" font-size="13" fill="#40576e" text-anchor="middle">71–80</text>
+<circle cx="767" cy="491.560" r="5.0" fill="#bc461d"/>
+<text x="767" y="680" font-size="13" fill="#40576e" text-anchor="middle">81–90</text>
+<circle cx="849" cy="494.646" r="5.0" fill="#bc461d"/>
+<text x="849" y="680" font-size="13" fill="#40576e" text-anchor="middle">91–100</text>
+<circle cx="931" cy="497.526" r="5.0" fill="#bc461d"/>
+<text x="931" y="680" font-size="13" fill="#40576e" text-anchor="middle">101–110</text>
+<circle cx="1013" cy="515.320" r="5.0" fill="#bc461d"/>
+<text x="1013" y="680" font-size="13" fill="#40576e" text-anchor="middle">111–120</text>
+<polyline fill="none" stroke="#bc461d" stroke-width="2.7" points="111,562.943 193,560.629 275,563.611 357,563.920 439,565.669 521,563.251 603,552.811 685,535.840 767,491.560 849,494.646 931,497.526 1013,515.320"/>
+<circle cx="111" cy="561.503" r="3.6" fill="#384cc1"/>
+<circle cx="193" cy="567.006" r="3.6" fill="#384cc1"/>
+<circle cx="275" cy="569.217" r="3.6" fill="#384cc1"/>
+<circle cx="357" cy="568.497" r="3.6" fill="#384cc1"/>
+<circle cx="439" cy="564.486" r="3.6" fill="#384cc1"/>
+<circle cx="521" cy="555.743" r="3.6" fill="#384cc1"/>
+<circle cx="603" cy="514.343" r="3.6" fill="#384cc1"/>
+<circle cx="685" cy="493.617" r="3.6" fill="#384cc1"/>
+<circle cx="767" cy="487.806" r="3.6" fill="#384cc1"/>
+<circle cx="849" cy="494.080" r="3.6" fill="#384cc1"/>
+<circle cx="931" cy="496.034" r="3.6" fill="#384cc1"/>
+<circle cx="1013" cy="493.257" r="3.6" fill="#384cc1"/>
+<polyline fill="none" stroke="#384cc1" stroke-width="2.7" points="111,561.503 193,567.006 275,569.217 357,568.497 439,564.486 521,555.743 603,514.343 685,493.617 767,487.806 849,494.080 931,496.034 1013,493.257"/>
+<circle cx="111" cy="560.886" r="2.2" fill="#007570"/>
+<circle cx="193" cy="562.120" r="2.2" fill="#007570"/>
+<circle cx="275" cy="565.720" r="2.2" fill="#007570"/>
+<circle cx="357" cy="567.983" r="2.2" fill="#007570"/>
+<circle cx="439" cy="565.051" r="2.2" fill="#007570"/>
+<circle cx="521" cy="563.971" r="2.2" fill="#007570"/>
+<circle cx="603" cy="564.743" r="2.2" fill="#007570"/>
+<circle cx="685" cy="562.120" r="2.2" fill="#007570"/>
+<circle cx="767" cy="560.474" r="2.2" fill="#007570"/>
+<circle cx="849" cy="555.794" r="2.2" fill="#007570"/>
+<circle cx="931" cy="555.949" r="2.2" fill="#007570"/>
+<circle cx="1013" cy="555.331" r="2.2" fill="#007570"/>
+<polyline fill="none" stroke="#007570" stroke-width="2.7" points="111,560.886 193,562.120 275,565.720 357,567.983 439,565.051 521,563.971 603,564.743 685,562.120 767,560.474 849,555.794 931,555.949 1013,555.331"/>
+<text x="550" y="716" font-size="15" fill="#40576e" text-anchor="middle">对话轮次（不一定等于模型写出的章号）</text>
+<text x="46" y="756" font-size="15" fill="#192f46" text-anchor="start">重复率：去掉标题和空白后，正文中此前各章已经出现过的连续 32 字窗口数 ÷ 本组全部窗口数。</text>
+<text x="46" y="781" font-size="15" fill="#192f46" text-anchor="start">每种输入各跑一条连载。逐字重复少，不代表情节没有雷同，也不代表模型一定按标题写了。</text>
+</svg>
