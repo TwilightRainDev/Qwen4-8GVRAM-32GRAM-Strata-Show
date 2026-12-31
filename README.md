@@ -22,6 +22,7 @@
 | 系统与驱动 | Windows 11；NVIDIA 驱动 615.56 / CUDA 13.4；WSL2 Ubuntu |
 | 显示模式 | 混合模式（Intel 核显输出 2560×1600 240Hz，独显 `display_active=Disabled`） |
 | 权重 | Unsloth `Qwen4-35B-A3B-abliterated-UD-IQ4_XS`（两个分片约 30GB；本机保留第二分片、`trunk40.gguf`、`pack/`、`mmproj-BF16.gguf`） |
+| n-gram 表（PLE） | 第二分片中的 `per_layer_token_embd.weight`（160,003,584 行 × 128 维）为 **IQ4_NL（4-bit）**，11.5GB；上游另提供 Q8_0 表（约 21.8GB），本机未使用、未下载 |
 | 引擎 | Strata `0.1.79-cuda13`（`strata-q4-lite`，build `bda530469671+cuda13.0`） |
 | 终端包 | `strata-terminal 0.1.77`（commit `c6957016d3345de2c4e1c8121cbf5f11dc6e0250`）；仓库不附带，需按上游安装 |
 | 草稿层 | DFlash2 pack `qwen4-35b-a3b-dflash2.q4_0-selq4.pack` + `draft_vocab.bin`（放在模型目录同级的 `dflash2/`） |
@@ -38,7 +39,7 @@
 | `dflash2/draft_vocab.bin` | 425,196 | `b1e1d3a7a9e4bf862dcd5923ce661fb59bbd07907e594df5cf86a62ac235cb91` |
 | `bench/tmp/expert-profile-40x256.bin`（均匀原始表） | 81,944 | `2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c` |
 | `trunk40.gguf`（由第一分片派生） | 19,922,402,432 | 体积大，未在本仓库记录；按上游发布校验 |
-| `Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00002-of-00002.gguf` | 11,520,258,240 | 同上 |
+| `Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00002-of-00002.gguf`（n-gram 表为 IQ4_NL） | 11,520,258,240 | 同上 |
 | `mmproj-BF16.gguf` | 902,822,144 | 同上 |
 
 本仓库不提供上述二进制和权重。引擎、终端包、草稿层、模型分片请从各自上游发布页获取，并核对文件大小与上游公布的 SHA-256；只对得上文件名不对得上哈希的文件不要用来复现。
