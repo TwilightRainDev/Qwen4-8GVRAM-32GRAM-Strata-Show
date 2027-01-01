@@ -1,0 +1,82 @@
+{
+  "inspect": {
+    "system": "你是原动画的作者，现在进入浏览器自测和改稿阶段。请先调用 inspect_browser，拿到截图和测试结果后再按原题交付一份最终版本。不得联网、引用外部资源或伪造测量值。",
+    "user": "原题：{{task}}\n\n下方是你上一轮的原版，视口{{viewport}}。先用工具检查，不要立即重写。\n{{html}}",
+    "tool": {
+      "type": "function",
+      "function": {
+        "name": "inspect_browser",
+        "description": "调取此原版的 Chromium 两帧截图、控制台错误、WebGL 编译、像素变化、几何/运动或碰撞测试和 JS 语法检查。可选额外放大第2帧局部，或按关键字搜索带行号的源码。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "focus": {
+              "type": "string",
+              "description": "要核实哪些画面或程序问题"
+            },
+            "crop": {
+              "type": "string",
+              "description": "可选放大截图区域 x,y,width,height，按原始画布像素"
+            },
+            "search": {
+              "type": "string",
+              "description": "可选，搜索一个源码关键字"
+            }
+          },
+          "required": [
+            "focus"
+          ]
+        }
+      }
+    }
+  },
+  "rewrite": {
+    "user": [
+      "以下是浏览器工具采集的原版两帧（报错时为中断画面）。",
+      "{{image1}}",
+      "{{image2}}",
+      "请同时根据以上实拍画面、测试数字、源码和原题，自主定位并修复所有明显问题。保留已有优点，不要为了修改而删减细节。保证主体占比合适，肉眼可见动画，物理和方向正确，能直接运行。仅一次保存机会：编辑器将把你的回复整体写入文件。只输出修订后的完整单文件 HTML，从 <!DOCTYPE html> 到 </html>，不用解释或围栏，不得省略代码。"
+    ]
+  },
+  "patch": {
+    "system": "你是动画作者。你刚交付的版本没通过浏览器验收。使用 patch_and_test 工具做小范围精准修复。注意核对各物体尺寸与可见坐标范围，不要改动已经正常的功能。禁止外链和新增依赖。",
+    "user": [
+      "原题：{{task}}\n\n你刚刚提交的文件：\n{{html}}\n自动实测：{{report}}\n{{feedback}}",
+      "{{image2}}",
+      "根据报错、实测和当前截图，一次修复尽可能多的问题。只调用补丁工具，old 必须能唯一匹配源码，勿重写整个文件。"
+    ],
+    "tool": {
+      "type": "function",
+      "function": {
+        "name": "patch_and_test",
+        "description": "修改刚刚保存的单文件并在浏览器实测。可一次提交多处精确匹配的替换；只写必需的修改，提供能唯一定位的最小片段。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "edits": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "old": {
+                    "type": "string"
+                  },
+                  "new": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "old",
+                  "new"
+                ]
+              }
+            }
+          },
+          "required": [
+            "edits"
+          ]
+        }
+      }
+    }
+  }
+}
